@@ -1,2 +1,0 @@
-# our-dailyr
-Ghj
